@@ -1,0 +1,1 @@
+Chirp version 1.1.2 has been released!  The source code and manual are now available.  In the next week or so I will post standalone Mac and Windows applications, and at some point I will organize the Wiki for species-specific notes, frequently asked questions, and other resources.
