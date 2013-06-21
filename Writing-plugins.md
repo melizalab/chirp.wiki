@@ -1,0 +1,3 @@
+For users interested in extending the functionality of the comparison algorithm, plugins can be supplied by external packages using Python's *pkg_resources* entry points. Comparison methods should register a class under the entry point `chirp.compare.method`. Consult the source in chirp/compare/base_comparison.py for the interface this class should implement. Additional storage formats can be provided using the `chirp.compare.storage` entry point; consult chirp/compare/file_storage.py and chirp/compare/sqlite\_storage.py for examples.
+
+This functionality is not available with the standalone versions of the program.

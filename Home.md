@@ -10,15 +10,15 @@
 
 ## Resources
 
-* [[Tutorial]]
-* [[Command-Line Scripts]]
+* [[Tutorials]]
+* [[Commandline scripts]]
 * [[Theory]]
-* [[Writing Plugins]]
-* [[Release Notes]]
+* [[Writing plugins]]
+* [[Release notes]]
 
 ## Installing
 
-**Chirp** is written in Python. You can install the package with `pip`: `pip install chirp`.
+**Chirp** is written in Python. You can install the package as follows: `pip install chirp`.
 
 Or you download a Mac OS X standalone application: LINK HERE. Note that the standalone application does not include the command-line scripts.
 
