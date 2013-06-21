@@ -9,6 +9,8 @@ The standalone application can be run by double-clicking the icon for the progra
 
 To open a file in the standalone application, drag the WAV file onto the icon, or start the application and then open a file from the menu.
 
+Things you can do in the graphical interface:
+
 * [[Spectrogram display and navigation|Spectrogram Navigation]]
 * [[Calculating pitch]]
 * [[Comparing signals]]

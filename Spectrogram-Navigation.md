@@ -1,7 +1,7 @@
 
-On loading a wave file, the interface will probably look something like \ref{fig:chirp-nomask}.
+On loading a wave file, the interface will probably look something like this:
 
-![The chirp GUI showing the spectrogram of a superb starling flight call](chirp_nomask.png)
+![The chirp GUI showing the spectrogram of a superb starling flight call](http://dmeliza.github.io/chirp/chirp_nomask.png)
 
 Immediately beneath the spectrogram are controls that manipulate the appearance of the spectrogram.
 
@@ -23,7 +23,7 @@ To view a restricted range of frequencies, click on the spectrogram with the rig
 
 To play the recording, press the 'p' button. If a temporal segment is selected, only that segment of the signal will be played. This functionality requires pyaudio.
 
-## Selecting temporal and spectrotemporal segments
+### Selecting temporal and spectrotemporal segments
 
 Segments identify regions of interest in the signal. They can be temporal or spectrotemporal.
 
@@ -35,7 +35,7 @@ Spectrotemporal elements are defined by a region in time-frequency space. The sh
 
 To create a spectrotemporal segment, click on the spectrogram with the left mouse button, then move the mouse to create an outline around the region of interest. Click the left mouse button to close the polygon. Press 's' to save the segment.
 
-## Manipulating segments
+### Manipulating segments
 
 When a segment is saved with the 's' key, an entry will appear in the listbox below the spectrogram, and the area associated with the segment will be overlaid on the spectrogram. The visibility of each segment can be controlled by clicking the associated check box, or by using the "Show All" and "Hide All" buttons. Segments selected in the listbox will appear with a thicker outline.
 
@@ -47,7 +47,7 @@ Complex segments can be created by trimming and/or splitting other segments. Und
 
 One of the primary purposes for the spectrotemporal segments is to mask out noise for the pitch tracking algorithm. See Mask design considerations for further notes on making good masks.
 
-## File operations
+### File operations
 
 Elements can be stored to disk for further editing and for use in later analysis steps. Both interval and spectrotemporal elements are stored in an *enhanced label* (*ebl*) file. The format of this file is based on the GIS "Well Known Text" standard. Select "Save Elements" from the File menu, or type Ctrl-S (Command-S on Mac). The current display parameters can also be saved from the File menu ("Save Parameters"). Note that the comments in the configuration file are lost in this process, so you may prefer to edit the file by hand.
 
@@ -56,3 +56,5 @@ To facilitate analyzing large libraries of recordings, shortcuts are provided fo
 You can save the current configuration in a file. If a file called 'chirp.cfg' is in the current directory when the program starts, *chirp* will load configuration data from this file. An example config file is provided in the root of the source directory (see [[Configuration file]]).
 
 On startup, if a file with a corresponding name and the *ebl* extension exists, any regions saved in this file will also be loaded.
+
+Next: [[Calculating pitch]]
