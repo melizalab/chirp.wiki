@@ -20,11 +20,11 @@ Field recordings also contain structured and unstructured noise from active sour
 
 It's a good idea to start with a fairly broadband mask and trim it down. The more harmonics in the signal, the stronger the evidence for the fundamental frequency (FF). Even harmonics you can't see in the spectrogram may be powerful enough to contribute positively. On the other hand, frequencies lower than the fundamental are only going to interfere. I usually follow closely below the FF and then take the mask well above the highest visible harmonic:
 
-![The spectrogram of the flight call has been masked](http://dmeliza.github.io/chirp/chirp_mask2.png)
+![The spectrogram of the flight call has been masked](http://dmeliza.github.io/chirp/doc/chirp_mask2.png)
 
 Unfortunately, as you can see from the pitch estimates (white and black circles), for this signal the tracker gets off the FF at a number of points. Several of the chains jump up to the higher harmonic, and the variance of the estimate is high (indicated by the black symbols). The first step I'll take is to subtract out the areas between the harmonics where the spectrogram smears. It's easy to do this by drawing out that region with the mouse and then using the 'x' key to subtract. As shown in the next figure, these regions can be entirely enclosed within the mask, and it often doesn't take a lot to get the algorithm back on track. The variance is still a little bad in the middle hairpin, but the central moment (see Pitch tracking theory) is still pretty much right on.
 
-![The mask has been refined to fix some pitch doubling errors](http://dmeliza.github.io/chirp/chirp_mask3.png)
+![The mask has been refined to fix some pitch doubling errors](http://dmeliza.github.io/chirp/doc/chirp_mask3.png)
 
 More examples showing how masks can deal with other kinds of interference are in the examples directory. Sometimes no amount of masking can produce a good pitch trace, or the mask may have to be drawn so tightly that you might as well have traced the pitch yourself. Standards will vary depending on the application, but a good general rule is that if you can't see the fundamental frequency clearly, the recording probably needs to be excluded.
 
@@ -36,7 +36,7 @@ As a final note, the tracker parameters, including the spectrogram resolution, c
 
 When you run the pitch tracker in *chirp* the results are overlaid on the spectrogram but they are not saved to disk. This allows you to fine-tune the masks without overwriting saved data. Typically you will draw masks for each of the signals in your data set, saving them to *ebl* files that have the same names as the recording files. To run the pitch tracker on a large set of recordings and output the results to files, you can use the batch analysis dialog in *chirp* (Analysis/Batch Analysis/Calculate Pitch), or you can use the *cpitch* [[command-line script|Commandline scripts]] (not available for standalone installations).
 
-![The batch pitch processing dialog](http://dmeliza.github.io/chirp/chirp_batchp.png)
+![The batch pitch processing dialog](http://dmeliza.github.io/chirp/doc/chirp_batchp.png)
 
 In the batch analysis window, add files to analyze to the list by clicking "Add Files". You can select multiple files in the file dialog. To remove them from the list, select them and click "Remove Files". Select a configuration file to use in the analysis. By default, the analysis will use whatever configuration file the main program is using. If no configuration file is supplied, default values will be used. It's recommended that you create a configuration file for every data set and alter it as needed. See 2.7 for more information on this file.
 
