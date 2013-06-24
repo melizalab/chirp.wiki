@@ -44,7 +44,7 @@ To merge two or more segments, select them in the list and click Merge. Only spe
 
 Complex segments can be created by trimming and/or splitting other segments. Under the hood, the segments are defined by polygons that can be simple or complex (i.e. with interior rings), and the **shapely** library is used to perform geometrical operations on those polygons. To remove a region from a segment, draw another region with the left mouse button and press the 'x' key. The drawn region will be subtracted from all the currently defined spectrotemporal segments. Conversely, if you press 'a' after drawing a region, it will be added to all the currently defined segments. Segments can also be directly subtracted from each other. Select two or more segments and press the Subtract button. The smaller segments will all be extracted from the largest one. Finally, you can select two segments and use the Split button to divide the two polygons into mutually disjoint regions.
 
-One of the primary purposes for the spectrotemporal segments is to mask out noise for the pitch tracking algorithm. See Mask design considerations for further notes on making good masks.
+One of the primary purposes for the spectrotemporal segments is to mask out noise for the pitch tracking algorithm. See [[Calculating pitch]] for further notes on making good masks.
 
 ### File operations
 

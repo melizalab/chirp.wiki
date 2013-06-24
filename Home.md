@@ -15,6 +15,7 @@
 * [[Theory]]
 * [[Writing plugins]]
 * [[Release notes]]
+* [[To do]]
 
 ## Installing
 
@@ -22,7 +23,9 @@
 
 Or you download a Mac OS X standalone application: LINK HERE. Note that the standalone application does not include the command-line scripts.
 
-Or you download the latest source: `git clone https://github.com/dmeliza/chirp.git`. To install from source, you will need:
+### Building from source
+
+Get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`. You will need the following prerequisites installed:
 
 1.  Python (>=2.6,<3; <http://www.python.org>)
 
@@ -30,11 +33,33 @@ Or you download the latest source: `git clone https://github.com/dmeliza/chirp.g
 
 3.  fftw (>= 3.2; <http://www.fftw.org/>)
 
-4.  wxWidgets (VER; LINK)
+To run the graphical interface you will also need:
+
+1.  wxPython (2.8.12; <http://www.wxpython.org>)
 
 Most of these programs and libraries are available through package installers.
 
-*compilation instructions*
+In the **chirp** source directory, run:
+
+    pip install -r requirements.txt
+    python setup.py install
+
+(You may wish to do this in a [virtualenv](http://www.virtualenv.org))
+
+#### OS X installation
+
+On OS X, wxpython may be somewhat challenging to install. The following steps worked for me on Snow Leopard:
+
+    virtualenv --distribute chirp_env
+    source chirp_env/bin/activate
+    git clone https://github.com/gldnspud/virtualenv-pythonw-osx.git
+    python virtualenv-pythonw-osx/install_pythonw.py chirp_env/
+    sudo port install wxWidgets
+    sudo port fetch py27-wxpython
+    tar jxvf opt/local/var/macports/distfiles/py-wxpython/wxPython-src-2.8.12.1.tar.bz2
+    cd wxPython-src-2.8.12.1/wxPython
+    python setup.py install
+
 
 ## License
 

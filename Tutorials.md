@@ -14,4 +14,5 @@ Things you can do in the graphical interface:
 * [[Spectrogram display and navigation|Spectrogram Navigation]]
 * [[Calculating pitch]]
 * [[Comparing signals]]
+* [[Calculating feature statistics]]
 
