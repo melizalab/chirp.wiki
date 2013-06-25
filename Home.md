@@ -27,7 +27,7 @@ You will need the following prerequisites installed:
 
 To run the graphical interface you will also need:
 
-1.  wxPython (2.8.12; <http://www.wxpython.org>)
+1.  wxPython (2.9.4; <http://www.wxpython.org>)
 
 Most of these programs and libraries are available through package installers.  Other dependencies will be automatically fetched as part of the installation process.
 
@@ -39,22 +39,7 @@ In the **chirp** source directory, run:
     pip install -r gui-requirements.txt  # only needed for graphical interface
     python setup.py install
 
-(You may wish to do this in a [virtualenv](http://www.virtualenv.org)).
-
-#### OS X installation
-
-On OS X, wxpython may be somewhat challenging to install. The following steps worked for me on Snow Leopard:
-
-    virtualenv --distribute chirp_env
-    source chirp_env/bin/activate
-    git clone https://github.com/gldnspud/virtualenv-pythonw-osx.git
-    python virtualenv-pythonw-osx/install_pythonw.py chirp_env/
-    sudo port install wxWidgets
-    sudo port fetch py27-wxpython
-    tar jxvf opt/local/var/macports/distfiles/py-wxpython/wxPython-src-2.8.12.1.tar.bz2
-    cd wxPython-src-2.8.12.1/wxPython
-    python setup.py install
-
+(You may wish to do this in a [virtualenv](http://www.virtualenv.org), but see [[Virtualenv Notes]]).
 
 ## License
 
