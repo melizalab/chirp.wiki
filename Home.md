@@ -21,17 +21,18 @@
 
 You will need the following prerequisites installed:
 
-1.  Python (>=2.6,<3; <http://www.python.org>)
+1.  Python (>=2.6,&lt;3; <http://www.python.org>)
 2.  GEOS (>=3.1; <http://geos.osgeo.org>)
 3.  fftw (>= 3.2; <http://www.fftw.org/>)
 
-To run the graphical interface you will also need:
+The following dependencies are optional:
 
-1.  wxPython (2.9.4; <http://www.wxpython.org>)
+1.  wxPython (2.9.4; <http://www.wxpython.org>) - required for graphical interface
+2.  pyaudio (0.2.7; <https://github.com/bastibe/PyAudio>) - required for sound playback
 
 Most of these programs and libraries are available through package installers.  Other dependencies will be automatically fetched as part of the installation process.
 
-Due to persistent problems with wxPython I'm unable to support a binary distribution of **chirp**, but building from source is relatively painless. First, get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`.
+Due to persistent problems with wxPython and py2app I'm unable to support a binary distribution of **chirp**, but building from source is relatively painless. First, get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`.
 
 In the **chirp** source directory, run:
 
