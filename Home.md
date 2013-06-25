@@ -30,9 +30,9 @@ The following dependencies are optional:
 1.  wxPython (2.9.4; <http://www.wxpython.org>) - required for graphical interface
 2.  pyaudio (0.2.7; <https://github.com/bastibe/PyAudio>) - required for sound playback
 
-Most of these programs and libraries are available through package installers.  Other dependencies will be automatically fetched as part of the installation process.
+Most of these programs and libraries are available through package installers (see [[OS Notes]]).  Other dependencies will be automatically fetched as part of the installation process.
 
-Due to persistent problems with wxPython and py2app I'm unable to support a binary distribution of **chirp**, but building from source is relatively painless. First, get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`.
+Due to persistent problems with wxPython and py2app I'm unable to support a binary distribution of **chirp**, but building from source is relatively painless. First, get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`, or download from one of the links on the [main website](http://dmeliza.github.io/chirp).
 
 In the **chirp** source directory, run:
 
