@@ -19,32 +19,27 @@
 
 ## Installing
 
-**Chirp** is written in Python. You can install the package as follows: `pip install chirp`.
-
-Or you download a Mac OS X standalone application: LINK HERE. Note that the standalone application does not include the command-line scripts.
-
-### Building from source
-
-Get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`. You will need the following prerequisites installed:
+You will need the following prerequisites installed:
 
 1.  Python (>=2.6,<3; <http://www.python.org>)
-
 2.  GEOS (>=3.1; <http://geos.osgeo.org>)
-
 3.  fftw (>= 3.2; <http://www.fftw.org/>)
 
 To run the graphical interface you will also need:
 
 1.  wxPython (2.8.12; <http://www.wxpython.org>)
 
-Most of these programs and libraries are available through package installers.
+Most of these programs and libraries are available through package installers.  Other dependencies will be automatically fetched as part of the installation process.
+
+Due to persistent problems with wxPython I'm unable to support a binary distribution of **chirp**, but building from source is relatively painless. First, get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`.
 
 In the **chirp** source directory, run:
 
     pip install -r requirements.txt
+    pip install -r gui-requirements.txt  # only needed for graphical interface
     python setup.py install
 
-(You may wish to do this in a [virtualenv](http://www.virtualenv.org))
+(You may wish to do this in a [virtualenv](http://www.virtualenv.org)).
 
 #### OS X installation
 
