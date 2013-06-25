@@ -14,11 +14,11 @@ Immediately beneath the spectrogram are controls that manipulate the appearance 
 
 - **colormap:** select how power is mapped to color. Different people prefer different colors.
 
-Initially *chirp* will display the entire duration of the signal. Longer signals take longer to analyze, and opening a file more than a few seconds in length can take quite a while. To speed things up, use the 'hanning' spectrogram type, and increase the shift parameter. Future versions of *chirp* will dynamically adjust the shift value depending on the duration of the signal, but for now it's recommended that you split long recordings up into units like motifs or notes.
+Initially *chirp* will display the entire duration of the signal. Longer signals take longer to analyze, and opening a file more than a few seconds in length can take quite a while. To speed things up, use the 'hanning' spectrogram type, and increase the shift parameter. Future versions of *chirp* will dynamically adjust the shift value depending on the duration of the signal, but for now it's recommended that you split recordings longer than a minute or so into units like motifs or notes before trying to calculate high-resolution spectrograms.
 
 To zoom in on a segment of the signal, select a temporal interval by clicking on the spectrogram with the middle mouse button and drag. Vertical bars will indicate the selected region. Pressing the down arrow key will zoom in on the selected segment. Pressing up will zoom back to the previous viewpoint. When zoomed, pressing left and right arrow keys will pan the viewport across the spectrogram.
 
-To view a restricted range of frequencies, click on the spectrogram with the right mouse button and drag to select the range of interest. The view will zoom in to those frequencies. To zoom back out, press Shift and the up arrow key.
+To view a restricted range of frequencies, click on the spectrogram with the right mouse button and drag to select the range of interest. The view will zoom in to those frequencies. To zoom back out, press Shift and the up arrow key, or double-click the right mouse button.
 
 To play the recording, press the 'p' button. If a temporal segment is selected, only that segment of the signal will be played. This functionality requires *pyaudio*.
 
