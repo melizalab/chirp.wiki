@@ -20,4 +20,6 @@ Compilation is tricky on Windows. The following steps worked on XP, Service Pack
      [build_ext]
      compiler = mingw32
 6. Install setuptools (https://pypi.python.org/pypi/setuptools)
-7. Install dependent packages: `pip install libtfr shapely`
+7. Install libtfr. You may be able to use a binary package at https://pypi.python.org/pypi/libtfr/. Otherwise, try following the directions at https://github.com/melizalab/libtfr/wiki/Windows-Compilation (they are similar to these).
+8. Install shapely. Use the windows binary installer at https://pypi.python.org/pypi/Shapely#downloads
+9. Install wxPython (http://www.wxpython.org/download.php).
