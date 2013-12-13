@@ -10,7 +10,7 @@ With [MacPorts](http://www.macports.org)
 
 ### Windows
 
-Compilation is tricky on Windows. The following steps worked on XP, Service Pack 3 (work in progress):
+Compilation is tricky on Windows. The following steps worked on XP, Service Pack 3; however, the interface is broken in several respects (some keyboard commands don't work).
 
 1. Install Python 2.7.6 (http://www.python.org/getit/)
 2. Install the appropriate numpy binary for your version of Windows (see http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
@@ -23,3 +23,6 @@ Compilation is tricky on Windows. The following steps worked on XP, Service Pack
 7. Install libtfr. You may be able to use a binary package at https://pypi.python.org/pypi/libtfr/. Otherwise, try following the directions at https://github.com/melizalab/libtfr/wiki/Windows-Compilation (they are similar to these).
 8. Install shapely. Use the windows binary installer at https://pypi.python.org/pypi/Shapely#downloads
 9. Install wxPython (http://www.wxpython.org/download.php).
+10. Install matplotlib (http://matplotlib.org/downloads.html)
+11. Install various dependencies: `easy_install pyparsing python-dateutil pytz`
+12. Install chirp!
