@@ -32,7 +32,7 @@ The following dependencies are optional:
 
 Most of these programs and libraries are available through package installers (see [[OS Notes]]).  Other dependencies will be automatically fetched as part of the installation process.
 
-Due to persistent problems with wxPython and py2app I'm unable to support a binary distribution of **chirp**, but building from source is relatively painless. First, get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`, or download from one of the links on the [main website](http://dmeliza.github.io/chirp).
+Due to persistent problems with wxPython and py2app I'm unable to support standalone executable applications for **chirp**, but you can build from source or install a binary Python package. To build from source, get the latest source off github: `git clone https://github.com/dmeliza/chirp.git`, or download from one of the links on the [main website](http://dmeliza.github.io/chirp).
 
 In the **chirp** source directory, run:
 
@@ -42,6 +42,7 @@ In the **chirp** source directory, run:
 
 (You may wish to do this in a [virtualenv](http://www.virtualenv.org), but see [[Virtualenv Notes]]).
 
+A binary package for Windows XP is available on [PyPI](https://pypi.python.org/pypi/chirp)
 ## License
 
 **chirp** was written by C Daniel Meliza (dan AT meliza.org) and is licensed under the Gnu Public License (GPL) version 2; see COPYING for details.
