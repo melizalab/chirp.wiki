@@ -10,7 +10,7 @@ With [MacPorts](http://www.macports.org)
 
 ### Windows
 
-Compilation is tricky on Windows. The following steps worked on XP, Service Pack 3; however, the interface is broken in several respects (some keyboard commands don't work).
+The following steps worked on XP, Service Pack 3:
 
 1. Install Python 2.7.6 (http://www.python.org/getit/)
 2. Install the appropriate numpy binary for your version of Windows (see http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
