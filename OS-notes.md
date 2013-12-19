@@ -20,7 +20,7 @@ The following steps worked on XP, Service Pack 3:
 9. Install wxPython (http://www.wxpython.org/download.php).
 10. Install matplotlib (http://matplotlib.org/downloads.html)
 11. Install various other dependencies: `easy_install pyparsing python-dateutil pytz`
-12. Install chirp! `easy_install chirp`
+12. Install chirp! Download the binary egg from [PyPI](https://pypi.python.org/pypi/chirp#downloads) and then run `easy_install chirp-1.2.2-py2.7-win32.egg`
 
 ## Compilation
 
