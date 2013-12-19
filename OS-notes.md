@@ -22,6 +22,8 @@ The following steps worked on XP, Service Pack 3:
 11. Install various other dependencies: `easy_install pyparsing python-dateutil pytz`
 12. Install chirp! Download the binary egg from [PyPI](https://pypi.python.org/pypi/chirp#downloads) and then run `easy_install chirp-1.2.2-py2.7-win32.egg`
 
+If the installation completed successfully, there will be several executables in `C:\Python27\Scripts`, or wherever you installed Python. You should be able to double-click `chirp.exe` to start the GUI. The commandline scripts will have to be run from a terminal window.
+
 ## Compilation
 
 ### Windows
