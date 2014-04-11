@@ -24,12 +24,13 @@ The following steps worked on XP, Service Pack 3:
 
 If the installation completed successfully, there will be several executables in `C:\Python27\Scripts`, or wherever you installed Python. You should be able to double-click `chirp.exe` to start the GUI. The commandline scripts will have to be run from a terminal window.
 
-### Windows 7 (in progress)
+### Windows 7
 
 Install [anaconda](http://continuum.io/downloads). Open the anaconda shell and install dependencies from binstar:
 
     conda install -c https://conda.binstar.org/public wxpython
-    conda install -c https://conda.binstar.org/public fftw
+
+Install shapely and libtfr as described above. Download and install chirp from source or binary egg.
 
 ## Compilation
 
