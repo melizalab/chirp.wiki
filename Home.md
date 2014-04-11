@@ -42,7 +42,8 @@ In the **chirp** source directory, run:
 
 (You may wish to do this in a [virtualenv](http://www.virtualenv.org), but see [[Virtualenv Notes]]).
 
-A binary package for Windows XP is available on [PyPI](https://pypi.python.org/pypi/chirp)
+A binary package for Windows XP is available on [PyPI](https://pypi.python.org/pypi/chirp) - see [[OS Notes]]
+
 ## License
 
 **chirp** was written by C Daniel Meliza (dan AT meliza.org) and is licensed under the Gnu Public License (GPL) version 2; see COPYING for details.
