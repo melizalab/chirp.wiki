@@ -1,7 +1,6 @@
-
 The *chirp* interface includes a dialog for generating summary statistics of pitch in a batch of files. To access this dialog, select Analysis/Batch Analysis/Calculate Statistics from the menu:
 
-![The batch statistics dialog](http://dmeliza.github.io/chirp/doc/chirp_batchstats.png)
+![The batch statistics dialog](http://melizalab.github.io/chirp/doc/chirp_batchstats.png)
 
 Computing summary statistics is very straightforward. Add the files you want to
 analysis to the list, select an output file, and click Start. The output file is
