@@ -2,7 +2,7 @@ Many bioacoustic signals are tonal, consisting of one or more sinusoidal element
 
 Pitch is often modulated in time, and *chirp* is able to track pitch through a signal as it changes. You can run the pitch tracking algorithm from within *chirp* using the "Calculate Pitch" menu item under "Analysis". This is a computationally intensive operation and the program will be nonresponsive until it's finished. If temporal and/or spectrotemporal segments have been defined, the pitch will be calculated separately for each segment; otherwise, the pitch will be tracked throughout the whole signal.
 
-![Basic pitch tracking results](http://dmeliza.github.io/chirp/doc/chirp_pitch1.png)
+![Basic pitch tracking results](http://melizalab.github.io/chirp/doc/chirp_pitch1.png)
 
 On completion, the results will be overlaid on the spectrogram as a series of white and black markers. Black markers indicate time frames where the posterior variance of the estimate is too high. A separate series of markers is shown for each analysis chain (see [[Configuration file]] for more information about multiple chains). You can also load the results of a pitch calculation from a *plg* file using the "Open File" menu item, or, if the *plg* file has the same base name as the wave file, with "Load Pitch Data". In this case only a single set of markers will be shown.
 
@@ -26,7 +26,7 @@ It's a good idea to start with a fairly broadband mask and trim it down. The mor
 
 Unfortunately, as you can see from the pitch estimates (white and black circles), for this signal the tracker gets off F_0 at a number of points. Several of the chains jump up to the higher harmonic, and the variance of the estimate is high (indicated by the black symbols). The first step I'll take is to subtract out the areas between the harmonics where the spectrogram smears. It's easy to do this by drawing out that region with the mouse and then using the 'x' key to subtract. As shown in the next figure, these regions can be entirely enclosed within the mask, and it often doesn't take a lot to get the algorithm back on track. The variance is still a little bad in the middle hairpin, but the central moment (see [[Theory]]) is pretty much right on.
 
-![The mask has been refined to fix some pitch doubling errors](http://dmeliza.github.io/chirp/doc/chirp_mask3.png)
+![The mask has been refined to fix some pitch doubling errors](http://melizalab.github.io/chirp/doc/chirp_mask3.png)
 
 More examples showing how masks can deal with other kinds of interference are in the `examples` directory. Sometimes no amount of masking can produce a good pitch trace, or the mask may have to be drawn so tightly that you might as well have traced the pitch yourself. Standards will vary depending on the application, but a good general rule is that if you can't see the fundamental frequency clearly, the recording probably needs to be excluded.
 
@@ -38,7 +38,7 @@ As a final note, the tracker parameters, including the spectrogram resolution, c
 
 When you run the pitch tracker in *chirp* the results are overlaid on the spectrogram but they are not saved to disk. This allows you to fine-tune the masks without overwriting saved data. Typically you will draw masks for each of the signals in your data set, saving them to *ebl* files that have the same names as the recording files. To run the pitch tracker on a large set of recordings and output the results to files, you can use the batch analysis dialog in *chirp* (Analysis/Batch Analysis/Calculate Pitch), or you can use the *cpitch* [[command-line script|Commandline scripts]] (not available in standalone installations).
 
-![The batch pitch processing dialog](http://dmeliza.github.io/chirp/doc/chirp_batchp.png)
+![The batch pitch processing dialog](http://melizalab.github.io/chirp/doc/chirp_batchp.png)
 
 In the batch analysis window, add files to analyze to the list by clicking "Add Files". You can select multiple files in the file dialog. To remove them from the list, select them and click "Remove Files". Select a configuration file to use in the analysis. By default, the analysis will use whatever configuration file the main program is using. If no configuration file is supplied, default values will be used. It's recommended that you create a configuration file for every data set and alter it as needed. See 2.7 for more information on this file.
 
