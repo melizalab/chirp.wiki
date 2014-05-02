@@ -1,6 +1,6 @@
 On loading a wave file, the interface will probably look something like this:
 
-![The chirp GUI showing the spectrogram of a superb starling flight call](http://dmeliza.github.io/chirp/doc/chirp_nomask.png)
+![The chirp GUI showing the spectrogram of a superb starling flight call](http://melizalab.github.io/chirp/doc/chirp_nomask.png)
 
 Immediately beneath the spectrogram are controls that manipulate the appearance of the spectrogram.
 
