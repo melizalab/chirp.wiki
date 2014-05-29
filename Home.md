@@ -17,9 +17,37 @@
 * [[Release notes]]
 * [[To do]]
 
-## Installing
+## Quick Start
 
-You will need the following prerequisites installed:
+Installing chirp requires some facility with the command line. Do not be discouraged. The simplest solution is to use [anaconda](https://store.continuum.io/cshop/anaconda/) or [miniconda](http://conda.pydata.org/miniconda.html). After you've installed one of these, follow the instructions for your OS.
+
+### OS X and Linux
+
+Open a terminal (on OS X, it's under Applications/Utilities) and run the following commands:
+
+```
+conda update conda
+conda install -c https://conda.binstar.org/dmeliza chirp
+```
+
+On OS X, you should now be able to run chirp by typing `chirp`. On Linux, you will have to type `chirpgui`.
+
+### Windows
+
+Under Windows, open the Anaconda shell (or press the windows start key and enter `cmd` to get a shell).
+
+```
+conda update conda
+```
+
+
+### Conda
+
+The simplest method for installing chirp on Linux, OS X, or Windows is to use
+
+### Manual install
+
+Chirp requires the following prerequisites:
 
 1.  Python (>=2.6,&lt;3; <http://www.python.org>)
 2.  GEOS (>=3.1; <http://geos.osgeo.org>)
@@ -29,6 +57,7 @@ The following dependencies are optional:
 
 1.  wxPython (2.9.4; <http://www.wxpython.org>) - required for graphical interface
 2.  pyaudio (0.2.7; <https://github.com/bastibe/PyAudio>) - required for sound playback
+
 
 Most of these programs and libraries are available through package installers (see [[OS Notes]]).  Other dependencies will be automatically fetched as part of the installation process.
 
