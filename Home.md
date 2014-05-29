@@ -34,44 +34,17 @@ On OS X, you should now be able to run chirp by typing `chirp`. On Linux, you wi
 
 ### Windows
 
-Under Windows, open the Anaconda shell (or press the windows start key and enter `cmd` to get a shell).
+Under Windows, you should also install Git [here](http://git-scm.com/download/win), which comes with a basic bash shell. Open the git shell and run the following commands.
 
 ```
 conda update conda
+conda install pip numpy matplotlib wxpython
+pip install -i https://pypi.binstar.org/pypi/simple ewave
 ```
 
+Download the appropriate binary packages for libtfr [here](https://pypi.python.org/pypi/libtfr/) and Shapely [here](https://pypi.python.org/pypi/Shapely#downloads). You will probably want to pick the one for Python 2.7, 64-bit. Run each exe file and make sure it correctly locates your Anaconda installation. Back in the shell, type `conda list` and make sure both libtfr and shapely are present. Now run `easy_install chirp` and you should be able to run the GUI with `chirp` from the command-line.
 
-### Conda
-
-The simplest method for installing chirp on Linux, OS X, or Windows is to use
-
-### Manual install
-
-Chirp requires the following prerequisites:
-
-1.  Python (>=2.6,&lt;3; <http://www.python.org>)
-2.  GEOS (>=3.1; <http://geos.osgeo.org>)
-3.  fftw (>= 3.2; <http://www.fftw.org/>)
-
-The following dependencies are optional:
-
-1.  wxPython (2.9.4; <http://www.wxpython.org>) - required for graphical interface
-2.  pyaudio (0.2.7; <https://github.com/bastibe/PyAudio>) - required for sound playback
-
-
-Most of these programs and libraries are available through package installers (see [[OS Notes]]).  Other dependencies will be automatically fetched as part of the installation process.
-
-Due to persistent problems with wxPython and py2app I'm unable to support standalone executable applications for **chirp**, but you can build from source or install a binary Python package. To build from source, get the latest source off github: `git clone https://github.com/melizalab/chirp.git`, or download from one of the links on the [main website](http://melizalab.github.io/chirp).
-
-In the **chirp** source directory, run:
-
-    pip install -r requirements.txt
-    pip install -r gui-requirements.txt  # only needed for graphical interface
-    python setup.py install
-
-(You may wish to do this in a [virtualenv](http://www.virtualenv.org), but see [[Virtualenv Notes]]).
-
-Binary packages for Windows (XP and 7) are available on [PyPI](https://pypi.python.org/pypi/chirp) - see [[OS Notes]]
+Some additional installation notes are at [[OS Notes]]
 
 ## License
 
@@ -80,6 +53,3 @@ Binary packages for Windows (XP and 7) are available on [PyPI](https://pypi.pyth
 If you use **chirp** in an academic publication, you are kindly requested to cite the following article: Meliza CD, Keen SC, Rubenstein DR. (2013) Pitch- and spectral-based dynamic time warping methods for comparing field recordings of harmonic avian vocalizations. *Journal of the Acoustical Society of America*. <http://dx.doi.org/10.1121/1.4812269>
 
 THE PROGRAMS ARE PROVIDED "AS IS" WITHOUT WARRANTY OF MERCANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE OR ANY OTHER WARRANTY, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE UNIVERSITY OF CHICAGO OR DR. MELIZA BE LIABLE FOR ANY DIRECT OR CONSEQUENTIAL DAMAGES RESULTING FROM USE OF THE PROGRAMS. THE USER BEARS THE ENTIRE RISK FOR USE OF THE PROGRAMS.
-
-
-
