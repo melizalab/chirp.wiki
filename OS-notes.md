@@ -34,7 +34,7 @@ Install shapely and libtfr as described above. Download and install chirp from s
 
 ## Compilation
 
-### Windows
+### Windows XP
 
 Compilation is tricky on Windows. The following steps worked on XP, Service Pack 3. You should not need to follow these steps if you install a binary.
 
@@ -46,3 +46,7 @@ Compilation is tricky on Windows. The following steps worked on XP, Service Pack
 compiler = mingw32
 ```
 4. Build chirp with `python setup.py install`
+
+### Windows 7 / Anaconda
+
+Anaconda comes with MinGW. You'll need to edit `distutils.cfg` (probably under `C:\Anaconda\Lib\distutils`) or `setup.cfg` (in the source directory) as for Windows XP. You will also need to install the `libpython` package in anaconda: `conda install libpython) 
