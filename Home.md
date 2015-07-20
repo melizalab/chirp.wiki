@@ -34,6 +34,8 @@ On OS X, you should now be able to run chirp by typing `chirp`. On Linux, you wi
 
 ### Windows
 
+WARNING: the Chirp GUI is not fully functional with the current versions of Windows and wxWidgets. You can still use the commandline programs, but if your goal involves inspecting spectrograms, editing masks, or running jobs in the GUI, you should install Linux in a virtual machine and run chirp there. My apologies, but I'm unable to maintain a version of the software that I'm not using.
+
 Under Windows, you should also install Git [here](http://git-scm.com/download/win), which comes with a basic bash shell. Open the git shell and run the following commands.
 
 ```
